@@ -1,0 +1,60 @@
+name: rewuu-feedback-forms
+title: Rewuu Feedback Forms
+icon: ./assets/logo.svg
+organization: rewuu
+description: Add a Rewuu Feedback Forms link to your GitBook docs pages.
+summary: |
+  # Overview
+
+  Rewuu Feedback Forms is AI customer feedback software. This integration adds a **Rewuu Feedback Form** block to your GitBook docs pages so readers can open your published feedback form and share their experience in their own words.
+
+  # How it works
+
+  1. Install the integration on your GitBook site or space.
+  2. Set **Rewuu Feedback Form URL** to a published form link that starts with `https://rewuu.com/f/`.
+  3. Open the editor, type `/` to open the inline palette, and insert **Rewuu Feedback Form**.
+
+  The block renders a simple card with a link to your form. No scripts are added to your docs pages.
+
+  # Links
+
+  - [Rewuu](https://rewuu.com)
+  - [Privacy](https://rewuu.com/privacy)
+  - [Terms](https://rewuu.com/terms)
+  - [Docs](https://rewuu.com/docs)
+visibility: public
+script: ./src/index.ts
+scopes: []
+blocks:
+  - id: rewuu-feedback-form
+    title: Rewuu Feedback Form
+    description: Add a link to your Rewuu Feedback Form so readers can share feedback in their own words.
+externalLinks:
+  - label: Website
+    url: https://rewuu.com
+  - label: Privacy
+    url: https://rewuu.com/privacy
+  - label: Terms
+    url: https://rewuu.com/terms
+  - label: Docs
+    url: https://rewuu.com/docs
+categories:
+  - other
+configurations:
+  site:
+    properties:
+      form_url:
+        type: string
+        title: Rewuu Feedback Form URL
+        description: Link to your published Rewuu Feedback Forms form. Must start with https://rewuu.com/f/.
+    required:
+      - form_url
+  space:
+    properties:
+      form_url:
+        type: string
+        title: Rewuu Feedback Form URL
+        description: Link to your published Rewuu Feedback Forms form. Must start with https://rewuu.com/f/.
+    required:
+      - form_url
+target: all

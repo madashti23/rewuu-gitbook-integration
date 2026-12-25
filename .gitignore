@@ -1,0 +1,4 @@
+node_modules/
+.gitbook/
+*.log
+.DS_Store

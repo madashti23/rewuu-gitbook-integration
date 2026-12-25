@@ -1,0 +1,24 @@
+{
+  "name": "rewuu-gitbook-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewuu Feedback Forms for GitBook: a script-free integration block that links docs readers to a published Rewuu feedback form.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "scan:wording": "node scripts/wording-scan.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gitbook/runtime": "^0.26.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@gitbook/api": "^0.228.0",
+    "typescript": "^5.6.2"
+  }
+}
