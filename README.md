@@ -65,7 +65,8 @@ component with `createComponent` from `@gitbook/runtime`.
 gitbook-manifest.yaml   Integration manifest
 src/index.ts            createIntegration + Rewuu Feedback Form block
 src/validation.mjs      https://rewuu.com/f/... URL validation
-assets/logo.svg         Integration icon
+assets/logo.png         Integration icon
+assets/logo.svg         Editable vector source
 test/integration.test.mjs
 scripts/wording-scan.mjs
 ```

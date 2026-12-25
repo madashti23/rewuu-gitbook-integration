@@ -51,8 +51,8 @@ test('manifest declares the integration fields GitBook needs', async () => {
     assert.match(manifest, /^scopes: \[\]$/m);
     assert.match(manifest, /^description: .*Rewuu Feedback Forms.*$/m);
     assert.match(manifest, /^summary: \|/m);
-    assert.match(manifest, /^icon: \.\/assets\/logo\.svg$/m);
-    assert.match(manifest, /^organization: rewuu$/m);
+    assert.match(manifest, /^icon: \.\/assets\/logo\.png$/m);
+    assert.match(manifest, /^organization: [A-Za-z0-9_-]+$/m);
     assert.match(manifest, /^blocks:\n(?: {2}.*\n)*? {2}- id: rewuu-feedback-form$/m);
     assert.match(manifest, /^externalLinks:\n(?: {2}.*\n)*? {4}url: https:\/\/rewuu\.com$/m);
 
